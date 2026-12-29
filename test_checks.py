@@ -23,3 +23,10 @@ class Tests(unittest.TestCase):
             path = Path(tmp) / "input.txt"
             path.write_text('<title> </title>', encoding="utf8")
             self.assertEqual(len(list(check(path))), 2)
+
+    def test_whitespace_title(self):
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / "input.txt"
+            path.write_text('<html lang="en"><title>   </title><img alt="">', encoding="utf8")
+            findings = list(check(path))
+            self.assertEqual(len(findings), 1)

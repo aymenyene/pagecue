@@ -1,0 +1,1 @@
+<html lang="en"><title>Gallery</title><img src="map.png" alt="Campus map"></html>
