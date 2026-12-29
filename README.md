@@ -4,6 +4,8 @@
 
 Catch missing HTML basics before publishing a page. Runs locally with Python 3.10+ and the standard library. No installation or network connection is needed after download.
 
+![pagecue sample runs showing flagged and passing input](preview.svg)
+
 ## Quick start
 
 [Download the source](https://github.com/aymenyene/pagecue/archive/refs/heads/main.zip), extract it and open a terminal in the project folder. On Windows you can use `py` instead of `python`.
